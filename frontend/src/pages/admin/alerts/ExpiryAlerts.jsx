@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { CalendarWarning, Search } from 'lucide-react';
+import { CalendarClock } from "lucide-react";
 
 const ExpiryAlerts = () => {
   const [search, setSearch] = useState('');
@@ -52,7 +52,7 @@ const ExpiryAlerts = () => {
   return (
     <div className="p-6">
       <div className="flex items-center gap-3 mb-6">
-        <CalendarWarning className="text-orange-500" size={30} />
+        <CalendarClock className="text-orange-500" size={30} />
         <div>
           <h1 className="text-2xl font-bold">Expiry Alerts</h1>
           <p className="text-gray-500">
